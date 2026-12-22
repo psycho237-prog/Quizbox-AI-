@@ -1,2 +1,3 @@
 
-- **2026-12-21 (16:41 UTC)** — Tested and refined Quizbox features.
+- **2026-12-22 (12:27 UTC)** — Updated documentation for Quizbox-AI.
+- **2026-12-22 (20:41 UTC)** — Updated documentation for Quizbox-AI.
